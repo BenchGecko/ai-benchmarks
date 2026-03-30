@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Model Benchmarks — Compare LLMs, Agents, and MCP Servers | BenchGecko</title>
+<meta name="description" content="Comprehensive AI model benchmark data covering 346 models, 55 providers, and 40 benchmarks. Compare performance, pricing, and capabilities in one place.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0a0a0f;color:#e0e0e0;line-height:1.7}
+a{color:#22d3ee;text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+h1{font-size:2.4rem;color:#fff;margin-bottom:0.5rem;line-height:1.2}
+h2{font-size:1.5rem;color:#fff;margin:2.5rem 0 1rem;border-bottom:1px solid #222;padding-bottom:0.5rem}
+h3{font-size:1.15rem;color:#ccc;margin:1.5rem 0 0.5rem}
+p{margin-bottom:1rem;color:#b0b0b0}
+.hero{text-align:center;padding:3rem 0 2rem}
+.hero .subtitle{font-size:1.15rem;color:#888;margin-bottom:1.5rem}
+.badge{display:inline-block;background:#22d3ee;color:#000;padding:0.5rem 1.5rem;border-radius:6px;font-weight:600;font-size:1rem;margin:0.5rem 0.3rem}
+.badge:hover{background:#06b6d4;text-decoration:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:2rem 0}
+.stat{background:#111118;border:1px solid #1a1a2e;border-radius:10px;padding:1.5rem;text-align:center}
+.stat .number{font-size:2rem;font-weight:700;color:#22d3ee}
+.stat .label{color:#888;font-size:0.9rem;margin-top:0.3rem}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem}
+th{text-align:left;padding:0.7rem;border-bottom:2px solid #222;color:#fff;font-weight:600}
+td{padding:0.7rem;border-bottom:1px solid #1a1a2e;color:#b0b0b0}
+tr:hover td{background:#111118}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;margin:1.5rem 0}
+.feature{background:#111118;border:1px solid #1a1a2e;border-radius:10px;padding:1.5rem}
+.feature h3{margin-top:0;color:#fff}
+.footer{text-align:center;padding:3rem 0 2rem;color:#555;font-size:0.85rem;border-top:1px solid #151520;margin-top:3rem}
+@media(max-width:600px){h1{font-size:1.7rem}.stats{grid-template-columns:1fr 1fr}table{font-size:0.85rem}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="hero">
+<h1>AI Model Benchmarks</h1>
+<p class="subtitle">The most comprehensive comparison of large language models, AI agents, and MCP servers in one structured database</p>
+<a href="https://benchgecko.ai" class="badge">View Full Rankings</a>
+</div>
+
+<div class="stats">
+<div class="stat"><div class="number">346</div><div class="label">Models Tracked</div></div>
+<div class="stat"><div class="number">55</div><div class="label">Providers</div></div>
+<div class="stat"><div class="number">40</div><div class="label">Benchmarks</div></div>
+<div class="stat"><div class="number">629</div><div class="label">Score Entries</div></div>
+</div>
+
+<h2>Why Another Benchmark Site?</h2>
+<p>The AI model landscape changes weekly. New models ship from OpenAI, Anthropic, Google, Meta, Mistral, Cohere, and dozens of smaller labs. Each provider publishes benchmark results in different formats, on different tests, with different methodologies. There is no single source of truth that lets you compare a Claude model against GPT against Gemini against Llama on the same set of standardized benchmarks.</p>
+<p><a href="https://benchgecko.ai">BenchGecko</a> solves this by aggregating benchmark data from official papers, API documentation, and reproducible third-party evaluations into a normalized database. Every score is tagged with its source, date, and methodology so you can assess reliability yourself.</p>
+
+<h2>What We Track</h2>
+<p>The database covers the major evaluation suites that matter for practical model selection. These include reasoning benchmarks like MMLU, GPQA, and ARC-Challenge, coding benchmarks like HumanEval and SWE-bench, math benchmarks like GSM8K and MATH, and safety evaluations. Each model's scores are stored alongside pricing data, context window sizes, and availability information so you can make cost-performance tradeoffs.</p>
+
+<h3>Sample Benchmark Comparison</h3>
+<table>
+<tr><th>Model</th><th>MMLU</th><th>HumanEval</th><th>GSM8K</th><th>Context</th></tr>
+<tr><td>Claude 3.5 Sonnet</td><td>88.7</td><td>92.0</td><td>96.4</td><td>200K</td></tr>
+<tr><td>GPT-4o</td><td>88.7</td><td>90.2</td><td>95.8</td><td>128K</td></tr>
+<tr><td>Gemini 1.5 Pro</td><td>85.9</td><td>84.1</td><td>94.4</td><td>2M</td></tr>
+<tr><td>Llama 3.1 405B</td><td>87.3</td><td>89.0</td><td>96.8</td><td>128K</td></tr>
+</table>
+<p>Full, up-to-date comparison tables with 40 benchmarks are available on <a href="https://benchgecko.ai">BenchGecko</a>.</p>
+
+<h2>Beyond Models: Agents and MCP Servers</h2>
+<p>BenchGecko goes beyond raw model benchmarks. The platform also tracks AI agents (autonomous systems built on top of foundation models) and MCP servers (Model Context Protocol servers that extend model capabilities with tools and data sources). This is a blue ocean: no other platform provides structured quality ratings for MCP servers or unified comparison of agent frameworks.</p>
+<p>The agent database currently contains 165 entries with 325 agent-specific scores covering task completion rates, tool use accuracy, and multi-step reasoning performance. As the agent ecosystem matures, this data becomes increasingly valuable for teams choosing between frameworks like LangChain, CrewAI, AutoGPT, and Claude's native agent capabilities.</p>
+
+<h2>Data Architecture</h2>
+<div class="feature-grid">
+<div class="feature">
+<h3>Normalized Scores</h3>
+<p>All benchmark results are normalized to comparable scales with source attribution, so you know exactly where each number comes from.</p>
+</div>
+<div class="feature">
+<h3>Pricing Data</h3>
+<p>Input and output token prices, context window sizes, and rate limits are tracked alongside performance data for true cost-efficiency analysis.</p>
+</div>
+<div class="feature">
+<h3>Historical Tracking</h3>
+<p>Score entries are timestamped so you can track how model performance evolves across versions and updates.</p>
+</div>
+<div class="feature">
+<h3>Open Methodology</h3>
+<p>Every data point links back to its source. Official papers, API changelogs, and reproducible third-party evals are all cited.</p>
+</div>
+</div>
+
+<h2>Who Uses This</h2>
+<p>Engineering teams evaluating which model to integrate into their product. Researchers comparing state-of-the-art results across evaluation suites. CTOs making procurement decisions between AI providers. Independent developers choosing the best model for their budget and use case. Anyone who needs a single, structured reference for the fragmented world of AI model performance.</p>
+
+<h2>Explore the Data</h2>
+<p>Visit <a href="https://benchgecko.ai">BenchGecko</a> to browse the full database, filter by provider or benchmark, and generate side-by-side comparisons. The data is updated as new models and benchmark results are published.</p>
+
+<div class="footer">
+<p>Built by BenchGecko &mdash; CoinGecko for AI</p>
+</div>
+</div>
+</body>
+</html>
